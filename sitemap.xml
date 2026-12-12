@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Replace valentine-hearts.pages.dev with the real domain after binding a custom domain. -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://valentine-hearts.pages.dev/</loc><changefreq>weekly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://valentine-hearts.pages.dev/guides/valentine-calendar-for-boyfriend.html</loc><priority>0.8</priority></url>
+  <url><loc>https://valentine-hearts.pages.dev/guides/valentine-calendar-for-girlfriend.html</loc><priority>0.8</priority></url>
+  <url><loc>https://valentine-hearts.pages.dev/guides/valentine-calendar-for-best-friend.html</loc><priority>0.8</priority></url>
+  <url><loc>https://valentine-hearts.pages.dev/guides/long-distance-valentine-calendar.html</loc><priority>0.8</priority></url>
+  <url><loc>https://valentine-hearts.pages.dev/guides/valentine-countdown-ideas.html</loc><priority>0.8</priority></url>
+</urlset>

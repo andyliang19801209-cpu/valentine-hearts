@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>14 Hearts of February — Valentine Calendar Your Friends Fill | Hearts From Friends</title>
+<meta name="description" content="Make a free Valentine countdown calendar with 14 hearts. Send one link, friends and your favourite person hide notes inside, and you open one heart a day from February 1 to 14. No app, no sign-up.">
+<link rel="canonical" href="https://valentine-hearts.pages.dev/">
+<meta property="og:title" content="14 Hearts of February — a Valentine calendar your friends fill">
+<meta property="og:description" content="One link, 14 hearts, a note a day until Valentine's Day. Free, no app, no sign-up.">
+<meta property="og:type" content="website">
+<link rel="stylesheet" href="/assets/style.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>❤️</text></svg>">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"Hearts From Friends","applicationCategory":"LifestyleApplication","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"Free Valentine countdown calendar with 14 hearts your friends fill with notes, opened one a day from February 1 to 14."}
+</script>
+</head>
+<body>
+<div class="wrap">
+  <header class="site">
+    <a class="logo" href="/"><span class="heart">❤️</span> Hearts From Friends</a>
+    <nav class="site"><a href="#how">How it works</a><a href="#faq">FAQ</a><a href="#guides">Guides</a></nav>
+  </header>
+
+  <div class="hero">
+    <span class="badge">Free · no app · no sign-up</span>
+    <h1>14 hearts of February,<br>filled by your favourite people</h1>
+    <p class="lede">Make your Valentine countdown calendar, send one link, and let friends — or that one person — hide a note in each heart. From February 1 to 14, you open one a day.</p>
+  </div>
+
+  <div class="card" id="welcomeBack" style="display:none">
+    <h2>Welcome back</h2>
+    <div id="myCalendars"></div>
+  </div>
+
+  <form class="card" id="createForm">
+    <h2>Make my calendar</h2>
+    <label for="nameInput">Your name (the one friends know you by)</label>
+    <input type="text" id="nameInput" maxlength="40" placeholder="e.g. Maya" autocomplete="name" required>
+    <label>Pick a style</label>
+    <div class="styles" role="radiogroup" aria-label="Calendar style">
+      <button type="button" class="style-opt" data-style="blush" aria-checked="true"><span class="swatch sw-blush"></span>Blush</button>
+      <button type="button" class="style-opt" data-style="rosewood" aria-checked="false"><span class="swatch sw-rosewood"></span>Rosewood</button>
+      <button type="button" class="style-opt" data-style="candy" aria-checked="false"><span class="swatch sw-candy"></span>Candy</button>
+      <button type="button" class="style-opt" data-style="midnight" aria-checked="false"><span class="swatch sw-midnight"></span>Midnight</button>
+    </div>
+    <div class="error" id="createError" role="alert"></div>
+    <button class="btn block" id="createBtn" type="submit">Create my calendar</button>
+    <p class="note">Takes about ten seconds. You get a link and a short code to share.</p>
+  </form>
+
+  <form class="card" id="codeForm">
+    <h2>Have a calendar code?</h2>
+    <label for="codeInput">Enter the 8-letter code from your friend's story picture</label>
+    <input type="text" id="codeInput" maxlength="12" placeholder="e.g. K7PX2M9Q" autocapitalize="characters">
+    <button class="btn secondary block" type="submit">Open that calendar</button>
+  </form>
+
+  <section class="block" id="how">
+    <h2>How it works</h2>
+    <div class="steps">
+      <div class="step"><span class="num">1</span><h3>Make it</h3><p>Type your name, pick a style, tap create. Your 14 hearts are ready instantly — no account, no app.</p></div>
+      <div class="step"><span class="num">2</span><h3>Send one link</h3><p>Drop the link in your group chats, your bio, or post the story picture with your calendar code.</p></div>
+      <div class="step"><span class="num">3</span><h3>They hide notes</h3><p>Each person picks an empty heart, chooses a sticker and writes up to 200 characters. Nobody can read it but you.</p></div>
+      <div class="step"><span class="num">4</span><h3>Open one a day</h3><p>From February 1 to Valentine's Day, tap that day's heart and read what's inside. The rest stay secret.</p></div>
+    </div>
+    <p>Fourteen hearts is a lot to fill from one chat — send it to a few. Family chat, class chat, work chat, and of course the person who makes February interesting. Friends can fill up to three hearts each, and filling one back is half the fun: anyone who opens your link can make their own calendar in the same tap.</p>
+  </section>
+
+  <section class="block">
+    <h2>What to write in a heart</h2>
+    <p>Short and specific beats grand and generic. A memory from last year, a thank-you you never said out loud, a countdown joke, a plan ("hot chocolate on the 13th, my treat"), or one honest sentence about why this person matters. Match the sticker to the message: a rose for romance, chocolate for a sweet tooth, a bear for a hug you owe them.</p>
+  </section>
+
+  <section class="block" id="guides">
+    <h2>Valentine calendar guides</h2>
+    <div class="guides">
+      <a href="/guides/valentine-calendar-for-boyfriend.html">For your boyfriend<span>14 small reasons, one a day</span></a>
+      <a href="/guides/valentine-calendar-for-girlfriend.html">For your girlfriend<span>Notes she'll screenshot</span></a>
+      <a href="/guides/valentine-calendar-for-best-friend.html">For your best friend<span>Galentine's, but make it 14 days</span></a>
+      <a href="/guides/long-distance-valentine-calendar.html">Long distance<span>Same hearts, different time zones</span></a>
+      <a href="/guides/valentine-countdown-ideas.html">Countdown ideas<span>What to write in every heart</span></a>
+    </div>
+  </section>
+
+  <section class="block" id="faq">
+    <h2>Questions</h2>
+    <details><summary>Is it really free?</summary><p>Yes. Making a calendar, sharing it and filling hearts with the classic wrapping are free. Optional extras — special wrappings, an AI love letter, an AI song — use "hearts" points you can buy in packs. Nothing else costs money.</p></details>
+    <details><summary>Do I need an account or an app?</summary><p>No. It runs in any phone or computer browser. Your calendar is recognised on the device you made it with, and your owner key is stored there too — keep the link somewhere safe.</p></details>
+    <details><summary>When do hearts open?</summary><p>Heart 1 opens on February 1, heart 2 on February 2, and so on until heart 14 on Valentine's Day. Before its day, everyone can see who filled a heart, never what they wrote.</p></details>
+    <details><summary>How many hearts can one person fill?</summary><p>Up to three per calendar, so there's room for everyone. Send your link to more than one chat to fill all 14.</p></details>
+    <details><summary>What if I make my calendar in February?</summary><p>Hearts whose day has already passed open as soon as they're filled, so late calendars still work — you just get a few notes at once.</p></details>
+    <details><summary>Is it private?</summary><p>Only the calendar owner reads the notes, each on its day. Notes are stored so the site can show them to you, so treat them like a greeting card and keep them kind.</p></details>
+  </section>
+
+  <footer class="site">
+    <p>❤️ Hearts From Friends — a free Valentine countdown calendar your friends fill. Made for group chats, long-distance loves and best friends everywhere.</p>
+  </footer>
+</div>
+<script src="/assets/app.js" defer></script>
+</body>
+</html>

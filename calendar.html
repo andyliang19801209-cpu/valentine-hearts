@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>14 Hearts of February | Hearts From Friends</title>
+<meta name="description" content="Hide a note in one of these 14 hearts. It opens on its February day — one a day until Valentine's Day.">
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="/assets/style.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>❤️</text></svg>">
+</head>
+<body data-style="blush">
+<div class="wrap">
+  <header class="site">
+    <a class="logo" href="/"><span class="heart">❤️</span> Hearts From Friends</a>
+    <nav class="site"><a href="/">Make my own</a></nav>
+  </header>
+
+  <div class="cal-head">
+    <span class="badge">February 1–14 · one heart a day</span>
+    <h1 id="calTitle">Loading hearts…</h1>
+    <p class="note" id="calSub"></p>
+    <div class="error" id="calError" role="alert"></div>
+  </div>
+
+  <div class="hearts" id="heartsGrid"></div>
+
+  <div class="card">
+    <h2>Share this calendar</h2>
+    <p class="note">Send the link to a few group chats — 14 hearts fill faster that way. If an app blocks links, share the code instead: friends enter it on the home page.</p>
+    <label for="shareLink">Calendar link</label>
+    <input type="text" id="shareLink" readonly>
+    <p>Code: <span class="code-chip" id="calCode">········</span></p>
+    <div class="share-row">
+      <button class="btn" id="copyBtn" type="button">Copy link</button>
+      <button class="btn secondary" id="nativeShareBtn" type="button">Share…</button>
+      <button class="btn secondary" id="storyPicBtn" type="button">Download story picture</button>
+    </div>
+    <div id="ownerTools" style="display:none">
+      <p class="note">This is your calendar (recognised on this device). Come back from February 1 and tap each day's heart to open it.</p>
+    </div>
+    <p class="note">Want your own 14 hearts? <a href="/">Make your calendar free</a> — then fill one back for the person who sent you this.</p>
+  </div>
+
+  <footer class="site"><p>❤️ Hearts From Friends — free, no app, no sign-up.</p></footer>
+</div>
+
+<dialog id="fillDialog">
+  <form class="dialog-body" id="fillForm" method="dialog">
+    <h2 id="fillTitle">Hide a note</h2>
+    <label for="fromInput">Your name</label>
+    <input type="text" id="fromInput" maxlength="40" placeholder="Who is this from?" required>
+    <label>Pick a sticker</label>
+    <div class="stickers">
+      <button type="button" class="sticker-opt" data-sticker="heart" aria-checked="true">❤️</button>
+      <button type="button" class="sticker-opt" data-sticker="rose" aria-checked="false">🌹</button>
+      <button type="button" class="sticker-opt" data-sticker="star" aria-checked="false">⭐</button>
+      <button type="button" class="sticker-opt" data-sticker="gift" aria-checked="false">🎁</button>
+      <button type="button" class="sticker-opt" data-sticker="kiss" aria-checked="false">💋</button>
+      <button type="button" class="sticker-opt" data-sticker="bear" aria-checked="false">🧸</button>
+      <button type="button" class="sticker-opt" data-sticker="cupid" aria-checked="false">💘</button>
+      <button type="button" class="sticker-opt" data-sticker="chocolate" aria-checked="false">🍫</button>
+    </div>
+    <label for="noteInput">Your note <span class="note" id="noteCount">0 / 200</span></label>
+    <textarea id="noteInput" maxlength="200" placeholder="Something short and specific…" required></textarea>
+    <label>Wrapping</label>
+    <p class="note">
+      <label style="display:inline;font-weight:400"><input type="radio" name="wrapping" value="classic" checked> Classic (free)</label><br>
+      <label style="display:inline;font-weight:400"><input type="radio" name="wrapping" value="gold"> Gold foil · 10 hearts</label><br>
+      <label style="display:inline;font-weight:400"><input type="radio" name="wrapping" value="velvet"> Velvet · 10 hearts</label><br>
+      <label style="display:inline;font-weight:400"><input type="radio" name="wrapping" value="sparkle"> Sparkle · 15 hearts</label>
+    </p>
+    <div class="error" id="fillError" role="alert"></div>
+    <div class="success" id="fillSuccess"></div>
+    <button class="btn block" id="fillBtn" type="submit">Hide it in this heart</button>
+    <p class="note" style="text-align:center"><a href="#" onclick="document.getElementById('fillDialog').close();return false;">Cancel</a></p>
+  </form>
+</dialog>
+
+<dialog id="openDialog">
+  <div class="dialog-body">
+    <h2 id="openTitle">Heart</h2>
+    <div id="openBody"></div>
+    <button class="btn block" type="button" onclick="document.getElementById('openDialog').close()">Close</button>
+  </div>
+</dialog>
+
+<dialog id="packsDialog">
+  <div class="dialog-body">
+    <h2>Hearts points</h2>
+    <p>Special wrappings, an AI love letter and an AI song unlock with <strong>hearts</strong> points. Classic wrapping is always free.</p>
+    <div class="packs">
+      <div class="pack"><div class="price">$4.99</div><p>50 hearts</p><button class="btn" type="button" disabled title="PayPal checkout coming soon">Pay with PayPal</button></div>
+      <div class="pack"><div class="price">$9.99</div><p>120 hearts</p><button class="btn" type="button" disabled title="PayPal checkout coming soon">Pay with PayPal</button></div>
+      <div class="pack"><div class="price">$19.99</div><p>300 hearts</p><button class="btn" type="button" disabled title="PayPal checkout coming soon">Pay with PayPal</button></div>
+    </div>
+    <p class="note">Checkout opens soon. For now, hide your note with the free classic wrapping.</p>
+    <button class="btn secondary block" type="button" onclick="document.getElementById('packsDialog').close()">Back</button>
+  </div>
+</dialog>
+
+<canvas id="shareCanvas" width="1080" height="1920"></canvas>
+<script src="/assets/app.js" defer></script>
+</body>
+</html>
