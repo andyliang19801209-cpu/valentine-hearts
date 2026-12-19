@@ -87,3 +87,6 @@ node tests/api.test.mjs   # 19 checks: create → fill → cap → hidden note �
 Static pages verified locally over HTTP (all 200). Full browser flow
 (create → share link → fill → story picture) needs the deployed site or
 `wrangler pages dev`, since `/api/*` and `/c/:code` are Functions.
+
+Production domains: `valentine-hearts.pages.dev`, `feb.kk5.uk`, `febhearts.wwxx.uk` (CNAME to `valentine-hearts.pages.dev`, added 2026-12-19).
+
