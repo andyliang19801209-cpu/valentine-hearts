@@ -1,0 +1,10 @@
+# Copy to wrangler.toml after creating the KV namespace, fill in the id.
+# Only needed for `wrangler pages deploy` from CLI; dashboard deploys can
+# bind KV in Settings instead (see README).
+name = "valentine-hearts"
+pages_build_output_dir = "."
+compatibility_date = "2026-12-01"
+
+[[kv_namespaces]]
+binding = "CAL_KV"
+id = "REPLACE_WITH_KV_NAMESPACE_ID"

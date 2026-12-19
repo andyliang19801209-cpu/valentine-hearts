@@ -9,10 +9,18 @@
 <meta property="og:title" content="14 Hearts of February — a Valentine calendar your friends fill">
 <meta property="og:description" content="One link, 14 hearts, a note a day until Valentine's Day. Free, no app, no sign-up.">
 <meta property="og:type" content="website">
+<meta property="og:image" content="https://valentine-hearts.pages.dev/assets/og-cover.png">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="/assets/style.css">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>❤️</text></svg>">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"WebApplication","name":"Hearts From Friends","applicationCategory":"LifestyleApplication","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"Free Valentine countdown calendar with 14 hearts your friends fill with notes, opened one a day from February 1 to 14."}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"Is the 14 Hearts Valentine calendar free?","acceptedAnswer":{"@type":"Answer","text":"Yes. Making a calendar, sharing the link and filling hearts with the classic wrapping are free, with no app and no sign-up."}},
+{"@type":"Question","name":"When do the hearts open?","acceptedAnswer":{"@type":"Answer","text":"Heart 1 opens on February 1 and one more opens each day until heart 14 on Valentine's Day, February 14."}},
+{"@type":"Question","name":"How many hearts can one person fill?","acceptedAnswer":{"@type":"Answer","text":"Up to three hearts per calendar, so there is room for everyone. Send the link to a few group chats to fill all 14."}}]}
 </script>
 </head>
 <body>
@@ -25,6 +33,7 @@
   <div class="hero">
     <span class="badge">Free · no app · no sign-up</span>
     <h1>14 hearts of February,<br>filled by your favourite people</h1>
+    <p class="countdown" id="countdown" aria-live="polite"></p>
     <p class="lede">Make your Valentine countdown calendar, send one link, and let friends — or that one person — hide a note in each heart. From February 1 to 14, you open one a day.</p>
   </div>
 
@@ -98,5 +107,16 @@
   </footer>
 </div>
 <script src="/assets/app.js" defer></script>
+<script>
+(function(){var el=document.getElementById('countdown');if(!el)return;
+function tick(){var now=new Date(),y=now.getFullYear();
+var start=new Date(y,1,1),end=new Date(y,1,14,23,59,59);
+if(now>end){start=new Date(y+1,1,1);}
+var diff=start-now;
+if(diff<=0){el.textContent='Hearts are opening now — one a day until Valentine\u2019s Day.';return;}
+var d=Math.floor(diff/864e5),h=Math.floor(diff/36e5)%24;
+el.textContent=d+' days '+h+'h until the first heart opens — get yours filled before February.';}
+tick();setInterval(tick,36e5);})();
+</script>
 </body>
 </html>

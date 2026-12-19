@@ -1,0 +1,9 @@
+# Hearts From Friends — 14 Hearts of February
+Free Valentine countdown calendar: create a calendar, share one link or 8-letter code,
+friends/partner hide notes in 14 hearts, owner opens one a day Feb 1-14. No app, no sign-up.
+- Home / create: https://valentine-hearts.pages.dev/
+- For boyfriend: https://valentine-hearts.pages.dev/guides/valentine-calendar-for-boyfriend.html
+- For girlfriend: https://valentine-hearts.pages.dev/guides/valentine-calendar-for-girlfriend.html
+- For best friend: https://valentine-hearts.pages.dev/guides/valentine-calendar-for-best-friend.html
+- Long distance: https://valentine-hearts.pages.dev/guides/long-distance-valentine-calendar.html
+- Countdown ideas: https://valentine-hearts.pages.dev/guides/valentine-countdown-ideas.html
